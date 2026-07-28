@@ -49,6 +49,8 @@ it('POST - Debe crear un nuevo usuario exitosamente', () => {
   })
 })
 
+```
+
 ## 🚀 Cómo ejecutar este proyecto localmente
 
 ### Pre-requisitos
